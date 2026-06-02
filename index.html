@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loading-overlay" class="loading-overlay" aria-hidden="false">
+        <div class="spinner" role="status" aria-label="Carregando"></div>
+    </div>
+    <audio id="bg-audio" src="./assets/music.m4a" loop preload="auto"></audio>
+    <div class="main">
+        <div class="page-1">
+            <img src="./assets/bg.svg" alt="Background">
+            <div class="stars">
+                <img src="./assets/stars.svg" alt="Stars">
+            </div>
+            <div class="play">
+                <button id="hidden-play-button" class="hidden-play-button" type="button" aria-hidden="true"
+                    tabindex="-1"></button>
+                <img id="play-image" src="./assets/play.svg" alt="Play">
+            </div>
+        </div>
+        <div class="page-2">
+            <img src="./assets/bg-2.svg" alt="Background 2">
+            <div class="key">
+                <img src="./assets/key.svg" alt="Key">
+            </div>
+            <div class="key-bright">
+                <img src="./assets/key-brig.svg" alt="Key Bright">
+            </div>
+            <div class="door">
+                <button id="hidden-door-button" class="hidden-door-button" type="button" aria-hidden="true"
+                    tabindex="-1"></button>
+                <img src="./assets/door.svg" alt="Door">
+            </div>
+        </div>
+        <div class="page-3">
+            <img src="./assets/bg-3.svg" alt="Background 3">
+            <form id="guest-form" action="" method="post">
+                <div class="input-group">
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="input-group">
+                    <label for="contato">Contato:</label>
+                    <input type="text" id="contato" name="contato" required>
+                </div>
+                <p id="form-status" class="form-status" aria-live="polite"></p>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
